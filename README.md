@@ -182,8 +182,16 @@ npm run deploy             # Build and deploy to Cloudflare Pages
 
 ---
 
+## Known Limitations
+
+- **No authentication or roles:** submissions, solution suggestions, and status updates are currently available without user accounts. Anyone who can access the app may submit content or change a report's status.
+- **No built-in moderation workflow:** the MVP does not yet provide moderator roles, abuse reporting, or automated spam prevention. Treat public submissions as untrusted user-generated content.
+- **Demo scope:** this project is a hackathon MVP, not yet a production-ready school issue-management system. A real deployment should add access control, moderation, rate limiting, and operational monitoring before being used by a school or community.
+
+---
+
 ## Ownership & AI Disclosure
 
 This is a solo project developed for **Cosmo Hacks 2026**.
 
-**AI Disclosure (Cosmo Hacks 2026):** Please complete/update this section before submission to describe how AI coding assistance was used during development, in accordance with the hackathon's official disclosure rules.
+**AI Disclosure (Cosmo Hacks 2026):** AI tools were used as development assistance, including ChatGPT and Google's Gemini through Antigravity. They helped with implementation and code generation, Cloudflare Pages/D1 migration guidance, debugging, code review, and documentation refinement. The project concept, product direction, feature decisions, integration choices, testing, and deployment were directed and reviewed by the human project author. AI tools are not project contributors or co-authors. This disclosure describes the assistance used; update it if the hackathon requires a different format or additional detail.
