@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment & local Wrangler secrets/state
+.env
+.env.local
+.env.*.local
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Logs and caches
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+
+data/*.sqlite*
+*.pem
+*.key

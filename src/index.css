@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --color-paper: #faf9f6;
+  --color-surface: #ffffff;
+  --color-stone-soft: #f2f0eb;
+  --color-stone-line: #e4e1d9;
+  --color-ink: #1c1917;
+  --color-ink-muted: #57534e;
+  --color-ink-subtle: #78716c;
+
+  --color-forest: #1f6f54;
+  --color-forest-hover: #185842;
+  --color-forest-soft: #ebf5f1;
+  --color-forest-border: #b8dacb;
+
+  --color-status-new: #25578a;
+  --color-status-new-bg: #eef4fa;
+  --color-status-new-border: #c5d9ee;
+
+  --color-status-progress: #9a5b08;
+  --color-status-progress-bg: #fef6e7;
+  --color-status-progress-border: #f0d7a7;
+
+  --color-status-resolved: #1f6f54;
+  --color-status-resolved-bg: #ebf5f1;
+  --color-status-resolved-border: #b8dacb;
+
+  --color-demo: #6c4f1d;
+  --color-demo-bg: #fdf6e3;
+  --color-demo-border: #e7cf93;
+
+  --color-danger: #b42318;
+  --color-danger-bg: #fef3f2;
+  --color-danger-border: #fecdca;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+}
+
+.dialog-backdrop {
+  background-color: rgba(28, 25, 23, 0.42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
